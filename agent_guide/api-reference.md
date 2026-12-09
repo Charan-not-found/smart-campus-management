@@ -43,6 +43,28 @@ Unexpected errors are handled by Spring Boot's default error handling.
 
 ## Access points
 
+### Local and LAN access
+
+The API enables CORS for localhost and common private-LAN frontend origins.
+Start the backend on the host machine and use
+`http://<host-lan-ip>:8080/api` from another device on the same network. The
+frontend dev server must also listen on the host's network interface (often
+configured with a `--host 0.0.0.0` option), and the host firewall must allow
+the frontend and backend ports.
+
+The default allowed origins cover `localhost`, `127.0.0.1`, `192.168.x.x`,
+`10.x.x.x`, and `.local` hostnames over HTTP. To use a different frontend
+origin or port, set `CORS_ALLOWED_ORIGIN_PATTERNS` to a comma-separated list
+of Spring origin patterns, for example:
+
+```text
+CORS_ALLOWED_ORIGIN_PATTERNS=http://localhost:*,http://192.168.1.25:5173
+```
+
+CORS controls which browser origins may read API responses; it does not
+provide authentication or prevent direct network access. Do not expose this
+unauthenticated API to an untrusted network.
+
 ### Students
 
 | Method | Path | Data/action |

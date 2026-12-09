@@ -54,6 +54,8 @@ smart-campus-management/
 
 ## Getting Started
 
+For complete setup and run instructions, see [User Guide](User%20Guide.md).
+
 ### Prerequisites
 
 - Java Development Kit (JDK)
