@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Campus</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><div class="brand"><span class="logo">SC</span> Smart Campus</div>
+ <div class="grow"></div><span id="conn" class="pill">…</span><button class="btn" id="demoBtn">Demo mode</button></header>
+<div class="shell"><aside id="nav"></aside>
+ <main><div id="ban"></div><section id="view"></section></main></div>
+<dialog id="dlg"><form id="frm" method="dialog"><h3 id="dt"></h3><div id="ff" class="grid"></div><div class="fe" id="fe"></div>
+ <div class="ft"><button type="button" class="btn" id="cx">Cancel</button><button class="btn primary" id="ok">Save</button></div></form></dialog>
+<div id="toast"></div>
+<!-- classic scripts (not ES modules) so this works when opened directly from disk -->
+<script src="config.js"></script>
+<script src="schema.js"></script>
+<script src="mock.js"></script>
+<script src="api.js"></script>
+<script src="ui.js"></script>
+<script src="app.js"></script>
+</body></html>
