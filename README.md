@@ -1,12 +1,5 @@
 # Smart Campus Management System
 
-<table>
-  <tr>
-    <td><a href="README.md"><strong>Project Overview</strong></a></td>
-    <td><a href="User%20Guide.md">User Guide</a></td>
-  </tr>
-</table>
-
 A Java-based Smart Campus Management System developed as part of the Object-Oriented Programming with Practice (OOPS) PBL.
 
 ## Overview
@@ -60,6 +53,8 @@ smart-campus-management/
 ```
 
 ## Getting Started
+
+For complete setup and run instructions, see [User Guide](User%20Guide.md).
 
 ### Prerequisites
 
